@@ -1,0 +1,86 @@
+/* Shared chapter & prologue navigation layout (container stays un-glowed) */
+.unified-nav-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+  padding: 0.75rem 0;
+  background: transparent;
+  border: none;
+  box-shadow: none;
+}
+
+.unified-nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Other tab buttons: glowing neon blue border outline only */
+.neon-blue-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 6px;
+  text-decoration: none;
+  font-family: monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #7beeff;
+  background: rgba(10, 16, 28, 0.85);
+  border: 1.5px solid #00d8ff;
+  box-shadow: 0 0 8px rgba(0, 216, 255, 0.55), inset 0 0 6px rgba(0, 216, 255, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.neon-blue-btn:hover {
+  color: #ffffff;
+  background: rgba(0, 216, 255, 0.16);
+  box-shadow: 0 0 12px rgba(0, 216, 255, 0.85), inset 0 0 8px rgba(0, 216, 255, 0.4);
+  transform: translateY(-1px);
+}
+
+/* Single set of page pills: glowing neon red outline by default */
+.chapter-pill-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  align-items: center;
+  justify-content: center;
+}
+
+.page-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-family: monospace;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #ff8099;
+  background: transparent;
+  border: 1.5px solid #ff2a55;
+  box-shadow: 0 0 7px rgba(255, 42, 85, 0.5), inset 0 0 5px rgba(255, 42, 85, 0.2);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, color 0.15s ease;
+}
+
+.page-pill-btn:hover {
+  color: #ffffff;
+  background: rgba(255, 42, 85, 0.18);
+  box-shadow: 0 0 12px rgba(255, 42, 85, 0.85);
+  transform: translateY(-1px);
+}
+
+/* Current page pill: solid neon red */
+.page-pill-btn.is-current,
+.page-pill-btn.active {
+  color: #ffffff;
+  background: #ff2a55;
+  border: 1.5px solid #ff2a55;
+  box-shadow: 0 0 12px rgba(255, 42, 85, 0.9);
+}

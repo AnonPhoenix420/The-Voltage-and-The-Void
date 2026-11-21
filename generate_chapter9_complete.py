@@ -13,7 +13,7 @@ site_header = """  <header>
 
 def get_ch9_nav_block(current_page, total_pages=16):
     prev_link = f"chapter-9-page-{current_page - 1}.html" if current_page > 1 else "chapter-8-page-16.html"
-    next_link = f"chapter-9-page-{current_page + 1}.html" if current_page < total_pages else "chapter-10-page-1.html"
+    next_link = f"chapter-9-page-{current_page + 1}.html" if current_page < total_pages else "index.html"
     
     prev_text = "← Prev" if current_page > 1 else "← Ch. 8"
     next_text = "Next Page →" if current_page < total_pages else "Ch. 10 Page 1 →"
@@ -157,7 +157,7 @@ STATUS: MULTI-PATH REFLECTION ACTIVE</code></pre>
     <p>Elena leaned against a boulder, adjusting the straps of her tactical rig as she stared down at the sprawling concrete fortress below. Her jaw was set, her eyes hard and unyielding despite the blood loss and exhaustion.</p>
     <p>'Then let's go finish it,' she rasped, taking the lead down the western slope.</p>
     <p>Chapter 9 complete. The glass horizon had been crossed. Terminal Zero awaited.</p>
-    <div style='margin-top: 2rem; padding: 1.5rem; background: #161b22; border: 1px solid var(--terminal-green); border-radius: 8px;'><h3 style='color: var(--terminal-green); margin-bottom: 0.5rem; font-family: monospace;'>OPERATIONAL ARC COMPLETE</h3><p style='color: #8b949e; font-size: 0.9rem; margin-bottom: 1rem;'>Chapter 9 complete. Proceed to Chapter 10.</p><a href='chapter-10-page-1.html' class='nav-btn' style='background: var(--terminal-green); color: #000; font-weight: bold; text-decoration: none; display: inline-block; padding: 10px 16px; border-radius: 4px;'>CHAPTER 10: Terminal Zero (Page 1) →</a></div>
+    <div style='margin-top: 2rem; padding: 1.5rem; background: #161b22; border: 1px solid var(--terminal-green); border-radius: 8px;'><h3 style='color: var(--terminal-green); margin-bottom: 0.5rem; font-family: monospace;'>OPERATIONAL ARC COMPLETE</h3><p style='color: #8b949e; font-size: 0.9rem; margin-bottom: 1rem;'>Chapter 9 complete. Proceed to Chapter 10.</p><a href='index.html' class='nav-btn' style='background: var(--terminal-green); color: #000; font-weight: bold; text-decoration: none; display: inline-block; padding: 10px 16px; border-radius: 4px;'>CHAPTER 10: Terminal Zero (Page 1) →</a></div>
     """)
 }
 
