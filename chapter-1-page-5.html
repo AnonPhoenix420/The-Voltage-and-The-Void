@@ -34,19 +34,6 @@
 
 <!-- TABS -->
 
-<h1 style="font-size: 1.8rem; color: #fff; margin-bottom: 0.5rem;">THE VOLTAGE AND THE VOID</h1>
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="unified-nav-wrap" data-unified-nav="true">
   <div class="unified-nav-row">
     <a class="neon-blue-btn" href="chapter-1-page-4.html">← Previous Page</a>
@@ -67,18 +54,13 @@
   </div>
 </div>
 
-<p style="color: var(--text-muted); margin-bottom: 1.5rem;">Serialized Dossier // Section I</p>
-<h2 style="color: var(--terminal-green); border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; margin-top: 1.5rem; margin-bottom: 1rem; font-size: 1.4rem;">CHAPTER 1: Silicon Thermal Drift</h2>
-<p style="color: var(--accent-red); font-family: monospace; font-size: 0.85rem; margin-bottom: 1.5rem;">Location: Terminal 4 / Data Ingestion Node // V. The Forensic Terminal</p>
-<div class="story-content">
-<p>Marcus pulled his eye away from the microscope lens, rubbing a hand across his tired face. His eyes were bloodshot, burning from twenty hours of continuous screen glare and the dry, recycled air of the terminal room.</p>
-<p>He reached out and tapped a command into his primary workstation terminal, bringing up the hex dump recovered from the volatile memory cache of the dying transceiver chip he had pulled from the substation floor.</p>
-<p><pre><code># hexdump -C -n 512 /mnt/usb/dump.raw
-00000000  4f 70 65 72 61 74 6f 72  20 49 73 20 4f 62 73 65  |Operator Is Obse|
-00000010  72 76 69 6e 67 20 54 68  65 20 56 6f 69 64 2e 20  |rving The Void. |
-00000020  54 68 65 20 56 6f 69 64  20 49 73 20 43 6f 6d 70  |The Void Is Comp|
-00000030  69 6c 69 6e 67 20 59 6f  75 2e 0a 00 00 00 00 00  |iling You.......|</code></pre></p>
-<p>"It's looping," Marcus muttered, his fingers hovering over the mechanical keys. "Every time the thermal threshold hits 85 degrees Celsius, the memory controller resets and spits out the exact same string."</p>
+<div class="ch1-neon-title" style="font-size:1.55rem;font-weight:700;color:#39ff14;text-shadow:0 0 8px rgba(57,255,20,0.65);margin:0 0 0.5rem 0;" style="font-weight:700;color:#39ff14;text-shadow:0 0 8px rgba(57,255,20,0.65);margin:0 0 1rem 0;">CHAPTER 1: THE SILICON WAKE</div>
+<h2 class="page-sub-title" style="font-size:1.55rem;color:#ffffff;font-weight:700;margin:0 0 1.1rem 0;">Page 5 — Three Racks on the Bench</h2>
+<p>Back at the center workbench in Terminal 4, the three custom-built rack-mount server chassis sat stripped of every outer panel like open ribcages under the low amber emergency strips. Earlier that night, Marcus had pushed one of the blades past its rated design power limit on the test bench just to see where the weakness actually lived, and the microscopic silicon pathways hadn't merely functioned—they had warped. Under unrelenting thermal stress, the atomic lattice expanded, microscopic copper interconnects stretched past their yield strength, and electrons began quantum-tunneling across gate oxides that were engineered to keep them strictly isolated. In dry forensic engineering literature, nobody wrote poetry about it; they called it electromigration and die-level thermal degradation, filing the charred board under a clean closure code and moving on to the next rack.</p>
+<p>In the field notes—and in the quiet, late-night talk among people who had seen too many "impossible" hardware deaths—it went by a simpler, uglier name: <strong>the bleed</strong>. Looking at the third chassis on the steel table, Marcus could see how <strong>the bleed</strong> didn't stay polite or contained inside a single chip. Heat and stray current crept along ground planes that should have stayed dead quiet, turning clean signal paths into backdoors for thermal runaway while the external power supply kept reading inside normal tolerance.</p>
+<p>Elena walked over from her dual monitors with a fresh printout of node timing intervals, her fingers tapping a steady rhythm against the edge of the stripped rack. "Look at the timestamp on the first fault in chassis one," she said, pointing to a cluster of millisecond offsets beside an east-corridor <strong>FLOCK SAFETY</strong> alert log. "Three minutes before the silicon started warping on your bench test, a <strong>FLOCK SAFETY</strong> unit four blocks away logged an irregular sync drift—and <strong>CYPH3R</strong> flagged a tight, rhythmic pulse riding the carrier line right behind it."</p>
+<p>Marcus set his magnifying lens down beside a tray of brass probes, his jaw tightening as he traced a discolored ring around a high-density trace. "Every time we line up what happens on the street with what cooks these boards, we keep running back into the same two names people throw around when the math stops making sense: <strong>HAARP</strong> and <strong>DEW</strong>." He looked up at Elena, holding her gaze across the humming steel chassis. "I don't care what banner is on the folder, Elena. Whatever is driving <strong>the bleed</strong> through these racks is using the grid like a fuse."</p>
+<p>Elena slid a thumb along the top edge of the server casing, her jaw set as rain kept drumming against the rear glass. "Keep the scope hot and let <strong>CYPH3R</strong> keep watching the east corridor. We're going to find out who's feeding the line before the next rack goes up in smoke."</p>
 </div>
 <!-- TABS -->
 

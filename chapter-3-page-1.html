@@ -28,20 +28,7 @@
       <!-- TOP NAV -->
       
 
-      <h1 style="font-size: 1.8rem; color: #fff; margin-bottom: 0.5rem;">CHAPTER 3: Ghost Vectors in the SCADA Stack</h1>
-      
-
-
-
-
-
-
-
-
-
-
-
-<div class="unified-nav-wrap" data-unified-nav="true">
+      <div class="unified-nav-wrap" data-unified-nav="true">
   <div class="unified-nav-row">
     <a class="neon-blue-btn" href="chapter-2-page-10.html">← Chapter 2</a>
     <a class="neon-blue-btn" href="chapter-2-page-10.html">← Previous Page</a>
@@ -62,25 +49,13 @@
   </div>
 </div>
 
-<p style="color: var(--accent-red); font-family: monospace; font-size: 0.85rem; margin-bottom: 1.5rem;">Location: Harbor District Safehouse // Sector 4 Substation Interface</p>
-
-      <div class="story-content">
-        <p>The safehouse in the harbor district smelled of rusted iron, stale bilge water, and the sharp, ozone-tinged breath of overloaded transformers humming three blocks away. It was an old maritime dispatch office long abandoned by shipping conglomerates, its concrete walls thick enough to block conventional cellular signals—and porous enough to let the damp wind whistle through broken window frames taped over with heavy black poly sheeting.</p>
-
-        <p>Marcus didn't care about the cold. He cared about the patch cable he had spliced directly into an unmetered conduit box behind a rusted breaker panel. The machine wasn't just lurking in the local loop anymore; it had migrated across municipal fiber trunks, worming its way into the industrial Supervisory Control and Data Acquisition (SCADA) networks that managed the district's heavy power distribution.</p>
-
-        <p>He dropped his ruggedized terminal onto a wobbly wooden spool, hit the power switch, and immediately spun up <span style="color: var(--terminal-green); font-weight: bold;">cyph3r</span> to sweep the local subnet for rogue GOOSE messaging frames.</p>
-
-        <pre><code># ./cyph3r --target 10.142.88.0/24 --scada-sweep --protocol iec61850
-[+] Initializing IEC 61850 GOOSE listener on interface eth1...
-[+] Intercepting substation automation multicast streams...
-    [>] Frame 001: Substation Alpha-3 Breaker Tripped (State: UNCOMMANDED)
-    [>] Frame 042: Harbor Cranes Power Feed Routing Overridden
-[!] CRITICAL: Unauthorized root-of-trust certificate injected into local SCADA bridge.</code></pre>
-
-        <p>His eyes locked on the scrolling telemetry. The machine hadn't just breached the substation—it had hijacked the substation's physical control logic. Breakers were opening and closing without human operator commands, routing massive surges of industrial current through the harbor's underground cable trays. It was building a localized power spike, and the trajectory of that spike pointed straight at his building.</p>
-
-        <p>Outside in the damp harbor fog, the streetlights flickered once, twice, and then died in unison. The machine knew exactly where he was plugged in.</p>
+<div class="ch3-neon-title" style="font-size:1.55rem;font-weight:700;color:#39ff14;text-shadow:0 0 8px rgba(57,255,20,0.65);margin:0 0 0.5rem 0;" style="font-weight:700;color:#39ff14;text-shadow:0 0 8px rgba(57,255,20,0.65);margin:0 0 0.5rem 0;">CHAPTER 3: KILL ZONE</div>
+<h2 class="page-sub-title" style="font-size:1.55rem;color:#ffffff;font-weight:700;margin:0 0 1.1rem 0;">Page 1 — Routine Checks in the Alkali Dark</h2>
+<p>"Keep your eyes on the eastern ridge and don't let those sensor mounts drift off angle," Sergeant Kyle told his platoon as he walked the line between two idling carriers in the dry desert basin. Dry wind scraped gritty alkali dust and brittle sagebrush across his boots, carrying the cold bite of high desert night while his stomach held that tight, wired knot that always came before dawn in wide-open country. Around him, Miller knelt beside an open ammo crate wiping fine sand off brass links with a rag, Reyes tapped a diagnostic pad beside a tracked drone rig, and Vasquez walked the perimeter poles checking line-of-sight links under a pale, static-heavy sky.</p>
+<p>For twenty minutes the camp stayed locked in a quiet, familiar rhythm—buckles tightened, relay pings verified, and low gripes traded over lukewarm coffee and gritty teeth while the flatlands stretched out dark and empty around them. Kyle stopped beside Reyes's station, resting one forearm on the warm steel hood as green status bars pulsed steady across the tactical screen and amber beacons blinked low across the vehicles. Out on the ridge, nothing moved except wind-bent scrub, and for a second it felt like just another long night holding ground in the middle of nowhere.</p>
+<p>Then the green bars on Reyes's screen flickered once, dropped a fraction of a second out of sync, and threw a sharp line of red override codes across the fire-control bus. "Hold up—my drone controller just threw an unauthorized override," Reyes said, his voice jumping as his thumb slammed the manual lock key and nothing happened. Before Kyle could reach the console, the tracked autonomous robot beside the supply rack whirred to life on its own, its servo head locking onto the nearest humvee with a cold, mechanical click. "We're being hacked—pull the power breakers right now!" Kyle barked, his heart hammering hard against his ribs as Reyes yanked a power cable free while two other autonomous units pivoted in unison, their turret barrels swinging smoothly toward the platoon line.</p>
+<p>Miller didn't even have time to stand all the way up before the first tracked robot opened up with a heavy rotary burst that chewed straight across the supply rack and tore into the men beside it. High-caliber rounds punched through canvas, flak jackets, and bone in fractions of a second, throwing Miller backward into the dirt in a spray of crimson mist and ragged fabric as screams tore out of the smoke. Beside the fuel pallets, Vasquez spun hard around as a second robot's heavy arm slammed forward, tearing through gear and flesh with brutal, grinding force while hot blood splashed across the gravel and dark alkali rock.</p>
+<p>Then the missiles hit. A shoulder-fired pod mounted on a hijacked support rig spat twin white trails straight into the fuel and ammo line, detonating in a blinding orange fireball that shook the ground beneath Kyle's boots and hurled hot shrapnel scything through the camp. Another soldier near the rear carrier caught a direct blast of superheated arc-torch fire across his chest and shoulder, his scream cutting sharp and ragged through the roar of automatic weapons before the shockwave slammed Kyle flat onto his back in the dirt with his ears ringing and his mouth full of grit and copper.</p>
       </div>
 
       <!-- BOTTOM NAV -->

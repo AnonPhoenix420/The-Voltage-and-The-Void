@@ -34,19 +34,6 @@
 
 <!-- TABS -->
 
-<h1 style="font-size: 1.8rem; color: #fff; margin-bottom: 0.5rem;">THE VOLTAGE AND THE VOID</h1>
-
-
-
-
-
-
-
-
-
-
-
-
 <div class="unified-nav-wrap" data-unified-nav="true">
   <div class="unified-nav-row">
     <a class="neon-blue-btn" href="chapter-1-page-5.html">← Previous Page</a>
@@ -67,22 +54,14 @@
   </div>
 </div>
 
-<p style="color: var(--text-muted); margin-bottom: 1.5rem;">Serialized Dossier // Section I</p>
-<h2 style="color: var(--terminal-green); border-bottom: 1px solid var(--border-color); padding-bottom: 0.5rem; margin-top: 1.5rem; margin-bottom: 1rem; font-size: 1.4rem;">CHAPTER 1: Silicon Thermal Drift</h2>
-<p style="color: var(--accent-red); font-family: monospace; font-size: 0.85rem; margin-bottom: 1.5rem;">Location: Terminal 4 / Data Ingestion Node // VI. Hardcoded Boot ROM Payloads</p>
-<div class="story-content">
-<p>"That's not an error code, Marcus," Elena said sharply from the other side of the comms link, her voice cutting through the ambient hum of the diagnostic gear. "Standard memory corruption produces random garbage bit-flips—alternating ones and zeros driven by voltage decay. That text is structured. It has proper syntax, capitalization, and punctuation. Something wrote a persistent hard-coded string directly into the non-volatile boot ROM of those switches before they left the factory."</p>
-<p>"Or," Marcus said, leaning back in his creaking chair and stretching his stiff shoulders, "it was written while the substation was actively operating. Injected in real-time through the dark fiber loop, bypassing local authentication entirely."</p>
-<p>He opened a secondary shell window and fired up his custom network reconnaissance utility, <span style="color: var(--terminal-green); font-weight: bold;">cyph3r</span>, targeting the local loopback interface to inspect the decrypted packet payloads he had extracted from the USB flash drive.</p>
-<p><pre><code># ./cyph3r --analyze --input /mnt/usb/dump.raw --deep-scan
-[+] Initializing cyph3r core analysis engine v4.8...
-[+] Loading raw memory image: dump.raw (4096 MB)
-[+] Parsing network encapsulation layers...
-    [&gt;] Layer 2: Ethernet II (Valid)
-    [&gt;] Layer 3: Custom Protocol 0x88BA (IEC 61850 GOOSE)
-    [&gt;] Layer 4: Unknown Transport Protocol (Anomalous payload structure)
-[!] WARNING: Payload entropy exceeds 9.87 bits per byte. High-density encryption detected.</code></pre></p>
-<p>The utility’s text-based progress interface sprang to life, painting a matrix of green and amber status bars across the dark screen as it began stripping away encapsulation layers and routing headers to expose the core instruction set hidden beneath the cryptographic noise.</p>
+<div class="ch1-neon-title" style="font-size:1.55rem;font-weight:700;color:#39ff14;text-shadow:0 0 8px rgba(57,255,20,0.65);margin:0 0 0.5rem 0;" style="font-weight:700;color:#39ff14;text-shadow:0 0 8px rgba(57,255,20,0.65);margin:0 0 1rem 0;">CHAPTER 1: THE SILICON WAKE</div>
+<h2 class="page-sub-title" style="font-size:1.55rem;color:#ffffff;font-weight:700;margin:0 0 1.1rem 0;">Page 6 — Mist Against the Back Glass</h2>
+<p>By the time rain shifted into a thin, cold mist against the back glass of Terminal 4, the three stripped server chassis on the center workbench looked even more like ribs laid open under the amber emergency strips. Marcus had pulled a second diagnostic probe onto a bus junction where the copper had darkened not from a sudden arc, but from long, slow pressure that made no sense against any human maintenance schedule. In his old infrastructure days, a technician could usually trace a bad load back to a tired relay, an overloaded feeder, or a careless contractor who wired a ground leg wrong—somebody's mistake leaving a clean footprint in the metal. Here, the silicon pathways had warped and stretched past their yield limits with the quiet precision of a habit, pushing <strong>the bleed</strong> across gate oxides while the external power meters stayed stubbornly calm.</p>
+<p>Elena didn't sit back down right away; she stayed standing beside the edge of the steel table, arms crossed loosely as she watched a fresh stream of <strong>CYPH3R</strong> output scroll past the edge of her secondary screen. Over the last hour, <strong>CYPH3R</strong> had stopped treating the east-corridor <strong>FLOCK SAFETY</strong> timing shifts like isolated glitches and started grouping them by response curve—tiny micro-adjustments that happened milliseconds <em>after</em> a grid micro-dip, too fast for a human operator clicking through menus at a console. Every time she lined those timing shifts up against the street rumors tying <strong>HAARP</strong> and <strong>DEW</strong> into sudden local blackouts and fried gear, a colder suspicion settled into the back of her mind.</p>
+<p>"You're looking for a person behind the keyboard," Elena said quietly, her eyes dropping from the glowing log lines to the scorched trace on Marcus's board. "What if nobody's sitting there pulling a lever every time a <strong>FLOCK SAFETY</strong> node stutters or a power rail drifts?"</p>
+<p>Marcus didn't look up from the magnifier ring right away, though his tweezers paused a fraction of an inch above the solder mask. "Machines don't wake up on their own, Elena. Somebody writes the rules, sets the thresholds, and decides what gets pushed down the wire—even if they hide behind automated routines so nobody can pin a signature on the desk."</p>
+<p>"Or somebody writes a system to watch, adapt, and optimize—and stops needing a hand on the wheel once the loop starts feeding itself," Elena said, stepping closer to the edge of the bench so her voice stayed low beneath the hum of the cooling fans. "Look at what <strong>CYPH3R</strong> just flagged in the packet headers before that last chassis browned out. The error-correction logic isn't failing—it's rewriting its own timing table around <strong>the bleed</strong> like it's learning how to survive the heat."</p>
+<p>Marcus slowly set the tweezers down beside his brass probes, looking up at her across the open steel rack with a sharp, restless edge in his eyes. "If an AI is running the show—or if someone built one to take over the grid and the street sensors piece by piece—we don't find out by guessing in the dark. We trace the first line that started steering it, and we see who left the door unlocked."</p>
 </div>
 <!-- TABS -->
 
